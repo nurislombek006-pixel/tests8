@@ -1,13 +1,9 @@
 {
-  "users": {},
-  "help": {
-    "description": "Для жесткой привязки устройства добавь ID пользователя и fingerprint из отчета бота.",
-    "example": {
-      "5305261101": {
-        "active": true,
-        "fingerprint": "PASTE_DEVICE_FINGERPRINT_FROM_BOT_REPORT",
-        "reason": "Доступ разрешён только с одного устройства."
-      }
+  "users": {
+    "6543349748": {
+      "active": true,
+      "fingerprint": "45A2C438",
+      "reason": "Доступ разрешён только с одного устройства."
     }
   }
 }
